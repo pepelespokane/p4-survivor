@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-11-29T01:01:47+00:00",
+ "generated": "2026-11-29T03:50:42+00:00",
  "poolWeeks": 13,
  "conferences": [
   {
@@ -15248,26 +15248,26 @@
      "neutral": false,
      "venue": "Boone Pickens Stadium",
      "tv": "ESPN2",
-     "state": "in",
-     "completed": false,
-     "detail": "0:22 - 2nd",
-     "period": 2,
-     "clock": "0:22",
+     "state": "post",
+     "completed": true,
+     "detail": "Final/2OT",
+     "period": 6,
+     "clock": "0:00",
      "home": {
       "id": "197",
       "abbr": "OKST",
       "name": "Oklahoma State",
       "rank": 99,
-      "score": "17",
-      "winner": null
+      "score": "49",
+      "winner": true
      },
      "away": {
       "id": "2305",
       "abbr": "KU",
       "name": "Kansas",
       "rank": 99,
-      "score": "24",
-      "winner": null
+      "score": "47",
+      "winner": false
      },
      "homeConf": "big12",
      "awayConf": "big12",
@@ -15279,26 +15279,26 @@
      "neutral": false,
      "venue": "FirstBank Stadium",
      "tv": "ESPN",
-     "state": "in",
-     "completed": false,
-     "detail": "9:37 - 2nd",
-     "period": 2,
-     "clock": "9:37",
+     "state": "post",
+     "completed": true,
+     "detail": "Final",
+     "period": 4,
+     "clock": "0:00",
      "home": {
       "id": "238",
       "abbr": "VAN",
       "name": "Vanderbilt",
       "rank": 99,
-      "score": "0",
-      "winner": null
+      "score": "12",
+      "winner": false
      },
      "away": {
       "id": "2633",
       "abbr": "TENN",
       "name": "Tennessee",
       "rank": 5,
-      "score": "3",
-      "winner": null
+      "score": "26",
+      "winner": true
      },
      "homeConf": "sec",
      "awayConf": "sec",
@@ -15310,26 +15310,26 @@
      "neutral": false,
      "venue": "Memorial Stadium (Bloomington, IN)",
      "tv": "FS1",
-     "state": "in",
-     "completed": false,
-     "detail": "11:36 - 2nd",
-     "period": 2,
-     "clock": "11:36",
+     "state": "post",
+     "completed": true,
+     "detail": "Final",
+     "period": 4,
+     "clock": "0:00",
      "home": {
       "id": "84",
       "abbr": "IU",
       "name": "Indiana",
       "rank": 14,
-      "score": "7",
-      "winner": null
+      "score": "41",
+      "winner": true
      },
      "away": {
       "id": "2509",
       "abbr": "PUR",
       "name": "Purdue",
       "rank": 99,
-      "score": "0",
-      "winner": null
+      "score": "14",
+      "winner": false
      },
      "homeConf": "big10",
      "awayConf": "big10",
@@ -15343,15 +15343,15 @@
      "tv": "ABC",
      "state": "in",
      "completed": false,
-     "detail": "9:30 - 1st",
-     "period": 1,
-     "clock": "9:30",
+     "detail": "9:56 - 4th",
+     "period": 4,
+     "clock": "9:56",
      "home": {
       "id": "333",
       "abbr": "ALA",
       "name": "Alabama",
       "rank": 6,
-      "score": "0",
+      "score": "23",
       "winner": null
      },
      "away": {
@@ -15359,7 +15359,7 @@
       "abbr": "AUB",
       "name": "Auburn",
       "rank": 99,
-      "score": "7",
+      "score": "24",
       "winner": null
      },
      "homeConf": "sec",
@@ -15374,15 +15374,15 @@
      "tv": "NBC",
      "state": "in",
      "completed": false,
-     "detail": "7:34 - 1st",
-     "period": 1,
-     "clock": "7:34",
+     "detail": "4:49 - 4th",
+     "period": 4,
+     "clock": "4:49",
      "home": {
       "id": "2483",
       "abbr": "ORE",
       "name": "Oregon",
       "rank": 12,
-      "score": "0",
+      "score": "21",
       "winner": null
      },
      "away": {
@@ -15390,7 +15390,7 @@
       "abbr": "WASH",
       "name": "Washington",
       "rank": 24,
-      "score": "3",
+      "score": "27",
       "winner": null
      },
      "homeConf": "big10",
@@ -15405,15 +15405,15 @@
      "tv": "ACC Network",
      "state": "in",
      "completed": false,
-     "detail": "3:48 - 1st",
-     "period": 1,
-     "clock": "3:48",
+     "detail": "1:59 - 4th",
+     "period": 4,
+     "clock": "1:59",
      "home": {
       "id": "25",
       "abbr": "CAL",
       "name": "California",
       "rank": 99,
-      "score": "6",
+      "score": "34",
       "winner": null
      },
      "away": {
@@ -15421,7 +15421,7 @@
       "abbr": "PITT",
       "name": "Pittsburgh",
       "rank": 99,
-      "score": "7",
+      "score": "17",
       "winner": null
      },
      "homeConf": "acc",
@@ -15434,17 +15434,17 @@
      "neutral": false,
      "venue": "Casino Del Sol Stadium",
      "tv": "Fox",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "detail": "11/28 - 9:00 PM EST",
-     "period": 0,
-     "clock": "0:00",
+     "detail": "0:40 - 2nd",
+     "period": 2,
+     "clock": "0:40",
      "home": {
       "id": "12",
       "abbr": "ARIZ",
       "name": "Arizona",
       "rank": 16,
-      "score": "0",
+      "score": "42",
       "winner": null
      },
      "away": {
@@ -15452,7 +15452,7 @@
       "abbr": "ASU",
       "name": "Arizona State",
       "rank": 99,
-      "score": "0",
+      "score": "7",
       "winner": null
      },
      "homeConf": "big12",
@@ -15465,17 +15465,17 @@
      "neutral": false,
      "venue": "TDECU Stadium",
      "tv": "ESPN2",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "detail": "11/28 - 9:30 PM EST",
-     "period": 0,
-     "clock": "0:00",
+     "detail": "2:18 - 2nd",
+     "period": 2,
+     "clock": "2:18",
      "home": {
       "id": "248",
       "abbr": "HOU",
       "name": "Houston",
       "rank": 18,
-      "score": "0",
+      "score": "14",
       "winner": null
      },
      "away": {
@@ -15483,7 +15483,7 @@
       "abbr": "BAY",
       "name": "Baylor",
       "rank": 99,
-      "score": "0",
+      "score": "13",
       "winner": null
      },
      "homeConf": "big12",
